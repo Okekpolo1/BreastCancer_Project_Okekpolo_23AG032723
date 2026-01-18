@@ -1,0 +1,128 @@
+/* ===== Global Reset ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ===== Body Styling ===== */
+body {
+    min-height: 100vh;
+    background: linear-gradient(
+        135deg,
+        #5a0f1b,   /* dark red */
+        #3b1f14    /* brown */
+    );
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+}
+
+/* ===== Main Card ===== */
+.container {
+    background: rgba(255, 255, 255, 0.95);
+    width: 420px;
+    padding: 35px 30px;
+    border-radius: 16px;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+/* ===== Header ===== */
+h2 {
+    text-align: center;
+    color: #7b1020; /* dark red */
+    margin-bottom: 8px;
+    font-weight: 700;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 14px;
+    color: #6b4c44; /* brown */
+    margin-bottom: 25px;
+}
+
+/* ===== Form ===== */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+input {
+    padding: 12px 14px;
+    border-radius: 8px;
+    border: 1px solid #d6b5bc; /* soft pink */
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+input:focus {
+    outline: none;
+    border-color: #c2185b; /* pink */
+    box-shadow: 0 0 0 2px rgba(194, 24, 91, 0.2);
+}
+
+/* ===== Button ===== */
+button {
+    margin-top: 15px;
+    padding: 13px;
+    background: linear-gradient(
+        135deg,
+        #7b1020,
+        #c2185b
+    );
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(123, 16, 32, 0.4);
+}
+
+button:active {
+    transform: translateY(0);
+    box-shadow: none;
+}
+
+/* ===== Prediction Result ===== */
+.result {
+    margin-top: 20px;
+    padding: 14px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 600;
+    background: #fbe9ee; /* very light pink */
+    color: #7b1020;
+    border: 1px solid #e6a8b4;
+}
+
+/* ===== Footer / Disclaimer ===== */
+.disclaimer {
+    margin-top: 18px;
+    font-size: 12px;
+    text-align: center;
+    color: #6b4c44;
+}
+
+/* ===== Animation ===== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

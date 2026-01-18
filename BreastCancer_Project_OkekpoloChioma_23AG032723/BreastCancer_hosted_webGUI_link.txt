@@ -1,0 +1,6 @@
+Name: Okekpolo Chioma
+Matric Number: 23AG032723
+Algorithm: Logistic Regression
+Model Persistence: Joblib
+Live URL: (after deployment)
+GitHub Link: (after upload)

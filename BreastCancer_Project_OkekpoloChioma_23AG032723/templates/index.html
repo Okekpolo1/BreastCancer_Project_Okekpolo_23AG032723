@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Breast Cancer Prediction System</title>
+
+    <!-- Link to CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Breast Cancer Prediction System</h2>
+        <p class="subtitle">
+            Intelligent, educational prediction using machine learning
+        </p>
+
+        <form method="POST">
+            <input
+                type="number"
+                step="any"
+                name="radius_mean"
+                placeholder="Radius Mean"
+                required
+            >
+
+            <input
+                type="number"
+                step="any"
+                name="texture_mean"
+                placeholder="Texture Mean"
+                required
+            >
+
+            <input
+                type="number"
+                step="any"
+                name="perimeter_mean"
+                placeholder="Perimeter Mean"
+                required
+            >
+
+            <input
+                type="number"
+                step="any"
+                name="area_mean"
+                placeholder="Area Mean"
+                required
+            >
+
+            <input
+                type="number"
+                step="any"
+                name="concavity_mean"
+                placeholder="Concavity Mean"
+                required
+            >
+
+            <button type="submit">
+                Predict Result
+            </button>
+        </form>
+
+        {% if prediction %}
+        <div class="result">
+            Prediction Result: <strong>{{ prediction }}</strong>
+        </div>
+        {% endif %}
+
+        <p class="disclaimer">
+            Disclaimer: This system is strictly for educational purposes and
+            must not be used as a medical diagnostic tool.
+        </p>
+    </div>
+
+</body>
+</html>
